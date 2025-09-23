@@ -1,0 +1,78 @@
+body {
+   font-family: "Bebas Neue", sans-serif;
+   font-weight: 400;
+   font-style: normal;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+   margin: 0;
+   background-color: #331333;
+}
+
+.calculadora {
+   background-color: #333;
+   border-radius: 10px;
+   padding: 40px;
+   box-shadow: 0 0 12px rgba( 0, 0, 0, 0.2);
+}
+
+#visor {
+   width: 93.5%;
+   height: 60px;
+   font-size: 24px;
+   text-align: center;
+   margin-bottom: 20px;
+   padding: 10px;
+   background-color: #eee;
+   border: none;
+   border-radius: 8px;
+}
+
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+#myButton {
+   color: #333;
+   font-family: "Bebas Neue", sans-serif;
+   padding: 10px;
+   font-size: 18px;
+   border: none;
+   cursor: pointer;
+   transition: background-color 0.3s;
+   border-radius: 8px;
+   justify-content: center;
+   align-items: center;
+}
+
+#myButton:hover {
+   background-color: #9610a8; 
+}
+
+#myButton:active {
+   background-color: whitesmoke;
+}
+
+#CU {
+   background-color: #b124c4;
+   color: #333;
+   font-family: "Bebas Neue", sans-serif;
+   padding: 10px;
+   font-size: 18px;
+   border: none;
+   cursor: pointer;
+   transition: background-color 0.3s;
+   border-radius: 8px;
+   justify-content: center;
+   align-items: center;
+}
+#CU:hover {
+    background-color: #e67fe6;
+}
+
+#CU:active {
+   background-color: whitesmoke;
+}
