@@ -7,11 +7,14 @@ body {
    align-items: center;
    height: 100vh;
    margin: 0;
-   background-color: #331333;
+   background-color: #3B060A;
+   background-image: url(aa/Purple\ and\ Orange\ Illustration\ Halloween\ Presentation.png);
+   background-repeat: no-repeat;
+   background-size: cover;
 }
 
 .calculadora {
-   background-color: #333;
+   background-color: #150c33;
    border-radius: 10px;
    padding: 40px;
    box-shadow: 0 0 12px rgba( 0, 0, 0, 0.2);
@@ -49,16 +52,16 @@ body {
 }
 
 #myButton:hover {
-   background-color: #9610a8; 
+   background-color: #3a2977; 
 }
 
 #myButton:active {
    background-color: whitesmoke;
 }
 
-#CU {
-   background-color: #b124c4;
-   color: #333;
+#MyButton {
+   color: #dfdfdf;
+   background-color: #3a2977;
    font-family: "Bebas Neue", sans-serif;
    padding: 10px;
    font-size: 18px;
@@ -69,10 +72,43 @@ body {
    justify-content: center;
    align-items: center;
 }
-#CU:hover {
-    background-color: #e67fe6;
+
+#MyButton:hover {
+   background-color: #dfdfdf; 
 }
 
-#CU:active {
+#O {
+   background-color: #e27100;
+   color: #dfdfdf;
+   font-family: "Bebas Neue", sans-serif;
+   padding: 10px;
+   font-size: 18px;
+   border: none;
+   cursor: pointer;
+   transition: background-color 0.3s;
+   border-radius: 8px;
+   justify-content: center;
+   align-items: center;
+}
+
+#butao {
+   background-color: #e27100;
+   color: #dfdfdf;
+   font-family: "Bebas Neue", sans-serif;
+   padding: 10px;
+   font-size: 18px;
+   border: none;
+   cursor: pointer;
+   transition: background-color 0.3s;
+   border-radius: 8px;
+   justify-content: center;
+   align-items: center;
+}
+
+#butao:hover {
+    background-color: #fce1c5;
+}
+
+#butao:active {
    background-color: whitesmoke;
 }

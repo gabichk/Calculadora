@@ -3,37 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calcuadora Top</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" >
+    <link rel="stylesheet" href="index.css">
+    <title>Calculadora top</title>
 </head>
 <body>
     <div class="calculadora">
-        
-        <input type="text" id="visor" readonly>
-          <div class="botoes">
-           <button onclick="limpar()">C</button>
-           <button onclick="apagar()">←</button>
-           <button onclick="adicionar('%')">%</button>
-           <button class="operador" onclick="adicionar('/')">/</button>
-      
-           <button onclick="adicionar('7')">7</button>
-           <button onclick="adicionar('8')">8</button>
-           <button onclick="adicionar('9')">9</button>
-           <button class="operador" onclick="adicionar('*')">*</button>
-      
-           <button onclick="adicionar('4')">4</button>
-           <button onclick="adicionar('5')">5</button>
-           <button onclick="adicionar('6')">6</button>
-           <button class="operador" onclick="adicionar('-')">-</button>
-      
-           <button onclick="adicionar('1')">1</button>
-           <button onclick="adicionar('2')">2</button>
-           <button onclick="adicionar('3')">3</button>
-           <button class="operador" onclick="adicionar('+')">+</button>
-      
-           <button onclick="adicionar('0')">0</button>
-           <button onclick="adicionar('.')">.</button>
-           <button onclick="calcular()" class="operador" style="grid-column: span 2;">=</button>
-        </div>
-      </div>
+      <input type="text" id="visor" readonly>
+         <div class="botoes" >
+
+
+           <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" >
+           <link rel="stylesheet" href="index.css">
+           
+
+           <button id="MyButton" onclick="limpar()">C</button>
+           <button id="MyButton" onclick="apagar()">←</button>
+           <button id="O" onclick="adicionar('%')">%</button>
+           <button id="butao" class="operador" onclick="adicionar('/')">/</button>
+
+           <button id="myButton" onclick="adicionar('7')">7</button>
+           <button id="myButton" onclick="adicionar('8')">8</button>
+           <button id="myButton" onclick="adicionar('9')">9</button>
+           <button id="butao" class="operador" onclick="adicionar('*')">*</button>
+
+           <button id="myButton" onclick="adicionar('4')">4</button>
+           <button id="myButton" onclick="adicionar('5')">5</button>
+           <button id="myButton" onclick="adicionar('6')">6</button>
+           <button id="butao" class="operador" onclick="adicionar('-')">-</button>
+
+           <button id="myButton" onclick="adicionar('1')">1</button>
+           <button id="myButton" onclick="adicionar('2')">2</button>
+           <button id="myButton" onclick="adicionar('3')">3</button>
+           <button id="butao" class="operador" onclick="adicionar('+')">+</button>
+
+           <button id="myButton" onclick="adicionar('0')">0</button>
+           <button id="butao" class="operador" onclick="adicionar('.')">.</button>
+           <button id="butao" onclick="calcular()" class="operador" style="grid-column: span 2;">=</button>
+         </div>
+    </div>
+
+    <script src="index.js" defer></script>
 </body>
 </html>
